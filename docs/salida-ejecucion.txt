@@ -1,0 +1,14 @@
+=== SONIDOS DE LOS ANIMALES ===
+Max (perro) ladra: ¡Guau!
+Nemo (pez) hace burbujas: blub blub.
+Donald (pato) grazna: ¡Cuac!
+
+=== ANIMALES QUE CAMINAN ===
+Max (perro) está caminando.
+Donald (pato) está caminando.
+
+=== ANIMALES QUE NADAN ===
+Nemo (pez) está nadando.
+Donald (pato) está nadando.
+
+Ejecución finalizada correctamente, sin excepciones.
